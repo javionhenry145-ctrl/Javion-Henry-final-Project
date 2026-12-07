@@ -1,0 +1,355 @@
+
+/* ==============================
+   STUDYSPOT - MAIN STYLESHEET
+   ============================== */
+
+:root {
+    --purple: #5544dc;
+    --purple-dark: #4032b5;
+    --navy: #172540;
+    --light-purple: #f5f4ff;
+    --white: #ffffff;
+    --text: #26334a;
+    --muted: #687386;
+    --border: #e1e4ed;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fc;
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* NAVIGATION */
+
+header {
+    background-color: var(--navy);
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: white;
+    letter-spacing: 0.5px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 8px;
+    font-size: 15px;
+    transition: color 0.2s ease;
+}
+
+nav a:hover {
+    color: #b5aaff;
+}
+
+.nav-button {
+    background-color: var(--purple);
+    padding: 10px 18px;
+    border-radius: 7px;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 440px;
+    background: linear-gradient(120deg, var(--navy), var(--purple));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 60px 20px;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero-content h1 {
+    font-size: 46px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #eeeeff;
+}
+
+.main-button {
+    background-color: white;
+    color: var(--purple);
+    padding: 14px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.main-button:hover {
+    background-color: #e9e6ff;
+    transform: translateY(-2px);
+}
+
+/* FEATURES AND CONTENT */
+
+.features {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.features h2 {
+    font-size: 30px;
+    color: var(--navy);
+    margin-bottom: 35px;
+}
+
+.feature-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.feature-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 280px;
+    border: 1px solid var(--border);
+    box-shadow: 0 4px 15px rgba(23, 37, 64, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(23, 37, 64, 0.12);
+}
+
+.feature-card h3 {
+    margin-bottom: 15px;
+    color: var(--purple);
+}
+
+.feature-card p {
+    line-height: 1.7;
+    color: var(--muted);
+}
+
+.feature-card .main-button {
+    margin-top: 15px;
+    font-size: 14px;
+    background-color: var(--purple);
+    color: white;
+}
+
+.feature-card .main-button:hover {
+    background-color: var(--purple-dark);
+}
+
+/* FORMS */
+
+.signup-form {
+    max-width: 450px;
+    margin: 30px auto;
+    padding: 35px;
+    background-color: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 5px 20px rgba(23, 37, 64, 0.07);
+}
+
+.signup-form label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+    color: var(--navy);
+}
+
+.signup-form input,
+.signup-form select,
+.signup-form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d5d9e3;
+    border-radius: 7px;
+    background-color: white;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.signup-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.signup-form input:focus,
+.signup-form select:focus,
+.signup-form textarea:focus {
+    outline: none;
+    border-color: var(--purple);
+    box-shadow: 0 0 0 3px rgba(85, 68, 220, 0.12);
+}
+
+.signup-form button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 14px;
+    background-color: var(--purple);
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+
+.signup-form button:hover {
+    background-color: var(--purple-dark);
+}
+
+.signup-form p {
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* BOOKING AND OTHER CARD BUTTONS */
+
+.feature-card form {
+    margin-top: 15px;
+}
+
+.feature-card form button {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--purple);
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.feature-card form button:hover {
+    background-color: var(--purple-dark);
+}
+
+.feature-card form button[name="cancel"] {
+    background-color: #dc3545;
+}
+
+.feature-card form button[name="cancel"]:hover {
+    background-color: #b52a37;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: var(--navy);
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    line-height: 1.8;
+    margin-top: 30px;
+}
+
+/* GENERAL LINKS */
+
+a {
+    transition: color 0.2s ease;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin-left: 0;
+    }
+
+    .hero {
+        min-height: 350px;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .features {
+        padding: 45px 5%;
+    }
+
+    .features h2 {
+        font-size: 26px;
+    }
+
+    .feature-card {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .signup-form {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 420px) {
+    .logo {
+        font-size: 23px;
+    }
+
+    .hero-content h1 {
+        font-size: 29px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+}
