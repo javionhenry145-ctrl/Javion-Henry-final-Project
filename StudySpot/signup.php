@@ -59,6 +59,9 @@ if (isset($_POST['register'])) {
     <nav>
         <a href="index.php">Home</a>
         <a href="login.php">Login</a>
+        <button type="button" class="theme-toggle" id="themeToggle">
+            🌙 Dark Mode
+        </button>
     </nav>
 </header>
 
@@ -109,6 +112,8 @@ if (isset($_POST['register'])) {
     </form>
 
 </section>
+
+<script src="js/script.js?v=11"></script>
 
 </body>
 </html>

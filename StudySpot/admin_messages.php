@@ -46,6 +46,9 @@ if (isset($_POST['admin_logout'])) {
     <div class="logo">StudySpot Admin</div>
     <nav>
         <a href="index.php">Website</a>
+        <button type="button" class="theme-toggle" id="themeToggle">
+            🌙 Dark Mode
+        </button>
     </nav>
 </header>
 
@@ -133,6 +136,8 @@ if (isset($_POST['admin_logout'])) {
 <?php endif; ?>
 
 </section>
+
+<script src="js/script.js?v=11"></script>
 
 </body>
 </html>

@@ -110,6 +110,9 @@ if (isset($_POST['book'])) {
         <a href="spaces.php">Study Spaces</a>
         <a href="my_bookings.php">My Bookings</a>
         <a href="logout.php">Logout</a>
+        <button type="button" class="theme-toggle" id="themeToggle">
+            🌙 Dark Mode
+        </button>
     </nav>
 </header>
 
@@ -156,6 +159,8 @@ if (isset($_POST['book'])) {
     <p>&copy; 2026 StudySpot. All Rights Reserved.</p>
     <p>Make room for focus.</p>
 </footer>
+
+<script src="js/script.js?v=11"></script>
 
 </body>
 </html>

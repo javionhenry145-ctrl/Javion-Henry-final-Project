@@ -49,51 +49,104 @@ if (isset($_POST['login'])) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Login | StudySpot</title>
-    <link rel="stylesheet" href="css/style.css?v=2">
+
+    <link rel="stylesheet" href="css/style.css?v=5">
 </head>
 
-<body>
+<body class="auth-page">
 
-<header>
-    <div class="logo">StudySpot</div>
+<header class="auth-header">
+    <a href="index.php" class="logo">
+        Study<span>Spot.</span>
+    </a>
 
     <nav>
         <a href="index.php">Home</a>
-        <a href="signup.php">Sign Up</a>
+        <a href="signup.php">Create Account</a>
+        <button type="button" class="theme-toggle" id="themeToggle">
+            🌙 Dark Mode
+        </button>
     </nav>
 </header>
 
-<section class="features">
+<main class="auth-main">
 
-    <h2>Welcome Back!</h2>
+    <div class="auth-decoration decoration-one"></div>
+    <div class="auth-decoration decoration-two"></div>
 
-    <form action="login.php" method="POST" class="signup-form">
+    <section class="auth-card">
 
-        <?php if ($message != ""): ?>
-            <p><?php echo htmlspecialchars($message); ?></p>
-        <?php endif; ?>
+        <div class="auth-icon">📚</div>
 
-        <label>Email Address</label>
-        <input type="email" name="email"
-               placeholder="Enter your email" required>
+        <span class="auth-label">WELCOME BACK</span>
 
-        <label>Password</label>
-        <input type="password" name="password"
-               placeholder="Enter your password" required>
+        <h1>Good to see you!</h1>
 
-        <button type="submit" name="login">
-            Login
-        </button>
-
-        <p>
-            Don't have an account?
-            <a href="signup.php">Sign Up</a>
+        <p class="auth-description">
+            Sign in to your StudySpot account
+            and get back to your learning journey.
         </p>
 
-    </form>
+        <?php if ($message != ""): ?>
+            <div class="auth-error">
+                <?php echo htmlspecialchars($message); ?>
+            </div>
+        <?php endif; ?>
 
-</section>
+        <form action="login.php" method="POST" class="auth-form">
+
+            <label for="email">Email Address</label>
+
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                required
+                autocomplete="email"
+            >
+
+            <label for="password">Password</label>
+
+            <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Enter your password"
+                required
+                autocomplete="current-password"
+            >
+
+            <button type="submit" name="login">
+                Sign In →
+            </button>
+
+        </form>
+
+        <div class="auth-divider">
+            <span>NEW TO STUDYSPOT?</span>
+        </div>
+
+        <p class="auth-switch">
+            Don't have an account?
+            <a href="signup.php">Create one here</a>
+        </p>
+
+        <a href="index.php" class="auth-back">
+            ← Back to homepage
+        </a>
+
+    </section>
+
+</main>
+
+<footer class="auth-footer">
+    © 2026 StudySpot. Make room for focus.
+</footer>
+
+<script src="js/script.js?v=11"></script>
 
 </body>
 </html>
