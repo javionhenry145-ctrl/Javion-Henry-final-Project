@@ -1,4 +1,3 @@
-
 <?php
 
 // Detect whether the website is running locally or online
@@ -50,4 +49,4 @@ if (!mysqli_real_connect(
     die("Database connection failed. Please try again later.");
 }
 
-?>
+
