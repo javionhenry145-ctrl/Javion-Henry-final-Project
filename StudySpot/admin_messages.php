@@ -2,15 +2,19 @@
 session_start();
 include 'db.php';
 
-// Temporary administrator access.
-// Change this password before using the system publicly.
-$admin_password = "StudySpotAdmin2026";
+// Get the administrator password from Render
+$admin_password = getenv("STUDYSPOT_ADMIN_PASSWORD");
+
+if (!$admin_password) {
+    $admin_password = "";
+}
 
 if (!isset($_SESSION['is_admin'])) {
 
     if (isset($_POST['admin_login'])) {
 
-        if ($_POST['admin_password'] === $admin_password) {
+        if ($admin_password !== "" &&
+            hash_equals($admin_password, $_POST['admin_password'])) {
             session_regenerate_id(true);
             $_SESSION['is_admin'] = true;
 
